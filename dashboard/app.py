@@ -2,16 +2,19 @@ from pathlib import Path
 from datetime import datetime
 from io import BytesIO
 import zipfile
+import sys
 
 import numpy as np
 import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 
+# Add project root to Python's module search path
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from simulation.core import load_cycle
-from evaluation import compare_all_controllers as baseline
-
-
 # ============================================================
 # VELOCITY | HEV INTELLIGENCE PLATFORM
 # ============================================================
