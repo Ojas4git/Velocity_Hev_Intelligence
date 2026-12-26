@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Historical research snapshot
+research_baseline_20261112/
+
+# Intermediate RL training checkpoints
+results/checkpoints*/
+results/tensorboard*/
+
+# Ignore all model archives under results
+results/*.zip
+results/**/*.zip
+
+# Keep only the two models required by the dashboard
+!results/sac_model_reward_v3.zip
+!results/sac_residual_model.zip
+# Backup source files
+*_backup.py
+# Historical experiment outputs
+results/dashboard_runs/
+results/driving_cycle_generalization_*/
+results/*timeseries*.csv
+results/*comparison*.csv
+results/*robustness*.csv
+results/*sensitivity*.csv
+results/*baseline*.png
